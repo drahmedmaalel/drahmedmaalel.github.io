@@ -45,12 +45,11 @@ nav a:hover{color:var(--accent);text-decoration:none}
 }
 
 /* hero */
-.hero{padding:48px 0 32px;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:44px;align-items:center}
-.portrait{margin:0;border-radius:18px;overflow:hidden;background:#eef1f3;box-shadow:0 24px 50px -28px rgba(15,40,50,.55);aspect-ratio:720/792}
+.hero{padding:48px 0 40px;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:40px;align-items:center}
+.portrait{margin:0;width:100%;max-width:340px;justify-self:end;border-radius:18px;overflow:hidden;background:#eef1f3;box-shadow:0 24px 50px -28px rgba(15,40,50,.55);aspect-ratio:720/792}
 .portrait img{display:block;width:100%;height:100%;object-fit:cover}
-.logos{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 22px;margin-bottom:46px}
-.logos a{display:flex;align-items:center;justify-content:center;flex:1 1 120px;min-width:0}
-.logos img{max-height:52px;max-width:100%;width:auto;object-fit:contain}
+.card .logo{display:inline-flex;align-items:center;height:42px;padding:6px 10px;margin-bottom:12px;background:#fff;border:1px solid var(--line);border-radius:8px}
+.card .logo img{height:28px;width:auto;max-width:180px;display:block}
 .hero h1{font-family:var(--serif);font-weight:650;font-size:clamp(32px,5vw,46px);line-height:1.1;margin:0 0 8px}
 .hero .role{font-size:18px;color:var(--muted);margin:0 0 16px}
 .tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
@@ -60,7 +59,7 @@ nav a:hover{color:var(--accent);text-decoration:none}
 .btn:hover{border-color:var(--accent);color:var(--accent);text-decoration:none}
 .btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
 .btn.primary:hover{color:#fff;filter:brightness(1.08)}
-@media (max-width:760px){.hero{grid-template-columns:1fr;padding-top:28px;gap:24px}.portrait{order:-1;max-width:420px}.logos{justify-content:center}.logos a{flex:0 1 40%}.logos img{max-height:44px}}
+@media (max-width:760px){.hero{grid-template-columns:1fr;padding-top:28px;gap:24px}.portrait{order:-1;max-width:300px;justify-self:start}}
 
 /* sections */
 section{padding:52px 0;border-top:1px solid var(--line)}
@@ -150,23 +149,14 @@ footer{border-top:1px solid var(--line);padding:30px 0 40px;color:var(--muted);f
     <figure class="portrait"><img src="images/portrait.svg" alt="Dr. Ahmed Maalel" width="440" height="484"></figure>
   </div>
 
-  <div class="logos" aria-label="Affiliations and networks">
-    <a href="https://www.issatso.rnu.tn" target="_blank" rel="noopener" title="ISSAT Sousse"><img src="images/issat-sousse-logo.svg" alt="ISSAT Sousse"></a>
-    <a href="https://www.uc.rnu.tn" target="_blank" rel="noopener" title="University of Sousse"><img src="images/univ-sousse-logo.svg" alt="University of Sousse"></a>
-    <a title="ARSII"><img src="images/arsii-logo.svg" alt="ARSII — Association of Scientific Research and Innovation in Computer Science"></a>
-    <a href="https://euraxess.ec.europa.eu/worldwide/africa" target="_blank" rel="noopener" title="EURAXESS Africa"><img src="images/euraxess-africa-logo.svg" alt="EURAXESS Africa"></a>
-    <a title="MSCA GloPol"><img src="images/msca-glopol-logo.svg" alt="MSCA GloPol"></a>
-  </div>
-
   <!-- ABOUT -->
   <section id="about">
     <div class="kicker">Short biography</div>
     <h2>About</h2>
-    <p class="lead">Dr Ahmed Maalel is an Associate Professor at the University of Sousse, Tunisia, an IEEE Senior Member, and the Co-Founder and President of ARSII, the Association of Scientific Research and Innovation in Computer Science, established in 2016. He earned his PhD in Computer Science in 2015 and his Habilitation to Direct Research (HDR) in 2022. Since 2019 he has headed the Project Management Office of the University of Sousse and contributed to its strategic think-tank committee. His career combines academic leadership, European project management, digital innovation, science communication and youth empowerment.</p>
+    <p class="lead">Dr Ahmed Maalel is an Associate Professor of Computer Science at ISSAT Sousse (University of Sousse, Tunisia), a researcher at the RIADI Laboratory (ENSI) and an IEEE Senior Member. He holds a PhD in Computer Science (2015) and a Habilitation to Direct Research (2022) from ENSI. His research covers artificial intelligence, decision support systems, crisis management, gamification of learning and the semantic web.</p>
     <div class="bio">
-      <p>A significant part of his work connects research with younger generations. As coordinator of the MSCA &amp; Citizens 2024–2025 project (TWISE Night), he has led the European Researchers' Night and Researchers at Schools activities: interactive workshops, scientific demonstrations and awareness actions that bring researchers closer to pupils and students and spark interest in research careers.</p>
-      <p>Through ARSII, he has organised and supervised numerous trainings, workshops, hackathons and capacity-building initiatives for pupils, university and engineering students, young researchers and early-career professionals, promoting digital skills, artificial intelligence, entrepreneurship and innovation, and strengthening cooperation between academia, industry and civil society.</p>
-      <p>At the international level, he serves as Regional Representative for EURAXESS Africa, promoting researcher mobility, international networking and participation in Horizon Europe (MSCA, Pillars 1 and 2, the Mediterranean and Africa Initiatives). His missions across Morocco, Egypt, Ethiopia, Kenya, Rwanda, Cameroon, Senegal, Nigeria and South Africa have strengthened Europe–Africa research cooperation. He also took part in the U.S. Department of State's International Visitor Leadership Program (IVLP) on Science and Technology Entrepreneurship, with professionals from 17 countries, in Washington D.C., Akron, Austin and Denver.</p>
+      <p>Beyond research, his work bridges academia, European cooperation and society. He co-founded ARSII in 2016 and has since led trainings, hackathons and outreach programmes for pupils, students and young researchers. As coordinator of the Horizon Europe project TWISE Night (MSCA &amp; Citizens, 2024–2025), he brought the European Researchers' Night and Researchers at Schools to Tunisia.</p>
+      <p>Internationally, he represents EURAXESS for Africa and serves as MSCA GloPol Regional Liaison Officer for the Maghreb, helping researchers access MSCA and Horizon Europe through missions across nine African countries. He headed the University of Sousse Project Management Office (2019–2024) and took part in the U.S. State Department's International Visitor Leadership Program on Science and Technology Entrepreneurship.</p>
     </div>
 
     <div class="stats">
@@ -178,13 +168,13 @@ footer{border-top:1px solid var(--line);padding:30px 0 40px;color:var(--muted);f
 
     <h3>Roles &amp; responsibilities</h3>
     <div class="grid2">
-      <div class="card"><h4>ARSII</h4><p>Co-founder and President of ARSII, the Association of Scientific Research and Innovation in Computer Science.</p></div>
-      <div class="card"><h4>EURAXESS Africa</h4><p>Representative for Africa, EURAXESS Worldwide (European Commission), since 2022.</p></div>
-      <div class="card"><h4>MSCA GloPol</h4><p>Regional Liaison Officer for Tunisia, Algeria and Morocco (with support for Jordan), Marie Skłodowska-Curie Actions global cooperation, since 2025.</p></div>
-      <div class="card"><h4>Academic quality &amp; programmes</h4><p>Coordinator of the SPI research master's programme and of the ASIIN accreditation of the Software Engineering engineering cycle at ISSAT Sousse; expert evaluator for ATEA; member of the University of Sousse doctoral committee in computer science.</p></div>
+      <div class="card"><span class="logo" title="ARSII"><img src="images/arsii-logo.svg" alt="ARSII"></span><h4>ARSII</h4><p>Co-founder and President of ARSII, the Association of Scientific Research and Innovation in Computer Science.</p></div>
+      <div class="card"><a class="logo" href="https://euraxess.ec.europa.eu/worldwide/africa" target="_blank" rel="noopener" title="EURAXESS Africa"><img src="images/euraxess-africa-logo.svg" alt="EURAXESS Africa"></a><h4>EURAXESS Africa</h4><p>Representative for Africa, EURAXESS Worldwide (European Commission), since 2022.</p></div>
+      <div class="card"><a class="logo" href="https://msca-glopol.eu" target="_blank" rel="noopener" title="MSCA GloPol"><img src="images/msca-glopol-logo.svg" alt="MSCA GloPol"></a><h4>MSCA GloPol</h4><p>Regional Liaison Officer for Tunisia, Algeria and Morocco (with support for Jordan), Marie Skłodowska-Curie Actions global cooperation, since 2025.</p></div>
+      <div class="card"><a class="logo" href="https://www.issatso.rnu.tn" target="_blank" rel="noopener" title="ISSAT Sousse"><img src="images/issat-sousse-logo.svg" alt="ISSAT Sousse"></a><h4>Academic quality &amp; programmes</h4><p>Coordinator of the SPI research master's programme and of the ASIIN accreditation of the Software Engineering engineering cycle at ISSAT Sousse; expert evaluator for ATEA; member of the University of Sousse doctoral committee in computer science.</p></div>
       <div class="card"><h4>Tunisia EURAXESS Network (TEN)</h4><p>WP2 Leader — digital platform of the Tunisia EURAXESS Network, since 2021.</p></div>
       <div class="card"><h4>Former Horizon 2020 / Horizon Europe NCP</h4><p>National Contact Point for ICT and for the digital cluster, Tunisian Ministry of Higher Education and Scientific Research (2017–2022).</p></div>
-      <div class="card"><h4>University of Sousse</h4><p>Head of the Project Management Office (2019–2024) and former member of the University Council (2020–2023).</p></div>
+      <div class="card"><a class="logo" href="https://www.uc.rnu.tn" target="_blank" rel="noopener" title="University of Sousse"><img src="images/univ-sousse-logo.svg" alt="University of Sousse"></a><h4>University of Sousse</h4><p>Head of the Project Management Office (2019–2024) and former member of the University Council (2020–2023).</p></div>
     </div>
   </section>
 
