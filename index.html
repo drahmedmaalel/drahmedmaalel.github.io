@@ -137,6 +137,26 @@ td{padding:12px 8px;border-bottom:1px solid var(--line);vertical-align:top}
 td:first-child{white-space:nowrap;color:var(--muted);font-weight:600;width:1%;padding-right:18px;font-variant-numeric:tabular-nums}
 
 footer{padding:36px 0 48px;color:var(--muted);font-size:12px;border-top:1px solid var(--line)}
+/* gallery */
+.gallery{columns:3 280px;column-gap:16px}
+.g-item{break-inside:avoid;margin:0 0 16px;position:relative;border-radius:var(--radius);overflow:hidden;cursor:zoom-in;box-shadow:var(--shadow);opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+.g-item.in{opacity:1;transform:none}
+.g-item img{display:block;width:100%;height:auto;transition:transform .6s ease}
+.g-item figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 16px 14px;font-size:14px;line-height:1.35;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.72));opacity:0;transform:translateY(8px);transition:opacity .35s,transform .35s}
+.g-item:hover img{transform:scale(1.06)}
+.g-item:hover figcaption,.g-item:focus-within figcaption{opacity:1;transform:none}
+@media (hover:none){.g-item figcaption{opacity:1;transform:none}}
+.lightbox{position:fixed;inset:0;z-index:100;background:rgba(0,0,0,.92);display:flex;align-items:center;justify-content:center;opacity:0;pointer-events:none;transition:opacity .3s}
+.lightbox.open{opacity:1;pointer-events:auto}
+.lightbox figure{margin:0;max-width:92vw;text-align:center}
+.lightbox img{max-width:92vw;max-height:80vh;border-radius:12px;display:block;margin:0 auto;transition:opacity .25s}
+.lightbox figcaption{color:#f5f5f7;font-size:15px;margin-top:14px;max-width:760px;margin-left:auto;margin-right:auto}
+.lightbox button{position:absolute;background:rgba(255,255,255,.12);color:#fff;border:0;border-radius:50%;width:48px;height:48px;font-size:30px;line-height:1;cursor:pointer;transition:background .2s}
+.lightbox button:hover{background:rgba(255,255,255,.25)}
+.lb-close{top:18px;right:18px}.lb-prev{left:18px;top:50%;transform:translateY(-50%)}.lb-next{right:18px;top:50%;transform:translateY(-50%)}
+.lb-count{position:absolute;top:28px;left:24px;color:#a1a1a6;font-size:14px;font-variant-numeric:tabular-nums}
+@media (max-width:640px){.lb-prev,.lb-next{top:auto;bottom:18px;transform:none}}
+@media (prefers-reduced-motion:reduce){.g-item{opacity:1;transform:none;transition:none}.g-item img{transition:none}}
 </style>
 </head>
 <body>
@@ -152,6 +172,7 @@ footer{padding:36px 0 48px;color:var(--muted);font-size:12px;border-top:1px soli
       <li><a href="#publications">Publications</a></li>
       <li><a href="#teaching">Teaching</a></li>
       <li><a href="#events">Events &amp; Awards</a></li>
+      <li><a href="#gallery">Gallery</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul></nav>
   </div>
@@ -392,6 +413,36 @@ footer{padding:36px 0 48px;color:var(--muted);font-size:12px;border-top:1px soli
     </table>
   </section>
 
+  <!-- GALLERY -->
+  <section id="gallery">
+    <div class="kicker">Moments</div>
+    <h2>Gallery</h2>
+    <p class="lead">Conferences, outreach and international cooperation — a few snapshots.</p>
+    <div class="gallery">
+      <figure class="g-item"><img src="gallery-01-mosaique-fm.jpg" alt="On air at Mosaïque FM, Tunis" loading="lazy" decoding="async"><figcaption>On air at Mosaïque FM, Tunis</figcaption></figure>
+      <figure class="g-item"><img src="gallery-02-afriqueeurope-saint-louis.jpg" alt="AfriqueEurope international conference — Université Gaston Berger, Saint-Louis, Senegal, March 2026" loading="lazy" decoding="async"><figcaption>AfriqueEurope international conference — Université Gaston Berger, Saint-Louis, Senegal, March 2026</figcaption></figure>
+      <figure class="g-item"><img src="gallery-03-euraxess-training-days-brussels.jpg" alt="EURAXESS Worldwide Training Days 2026 — European Commission, Brussels" loading="lazy" decoding="async"><figcaption>EURAXESS Worldwide Training Days 2026 — European Commission, Brussels</figcaption></figure>
+      <figure class="g-item"><img src="gallery-04-science4eu-brussels.jpg" alt="Science4EU — European Commission, Brussels" loading="lazy" decoding="async"><figcaption>Science4EU — European Commission, Brussels</figcaption></figure>
+      <figure class="g-item"><img src="gallery-05-euraxess-colleagues-brussels.jpg" alt="With fellow EURAXESS representatives, Brussels" loading="lazy" decoding="async"><figcaption>With fellow EURAXESS representatives, Brussels</figcaption></figure>
+      <figure class="g-item"><img src="gallery-06-innovation-fair-2025.jpg" alt="Innovation Fair 2025 — EURAXESS Africa" loading="lazy" decoding="async"><figcaption>Innovation Fair 2025 — EURAXESS Africa</figcaption></figure>
+      <figure class="g-item"><img src="gallery-07-washington-dc.jpg" alt="Embassy of Tunisia, Washington, D.C." loading="lazy" decoding="async"><figcaption>Embassy of Tunisia, Washington, D.C.</figcaption></figure>
+      <figure class="g-item"><img src="gallery-08-us-state-department-ivlp.jpg" alt="International Visitor Leadership Program — U.S. Department of State, Washington, D.C." loading="lazy" decoding="async"><figcaption>International Visitor Leadership Program — U.S. Department of State, Washington, D.C.</figcaption></figure>
+      <figure class="g-item"><img src="gallery-09-twise-conference.jpg" alt="TWISE — Tunisian Well-being through Inclusive ScienceE" loading="lazy" decoding="async"><figcaption>TWISE — Tunisian Well-being through Inclusive ScienceE</figcaption></figure>
+      <figure class="g-item"><img src="gallery-10-euraxess-africa-morocco.jpg" alt="EURAXESS Africa presentation with AIFS–AUF, Morocco" loading="lazy" decoding="async"><figcaption>EURAXESS Africa presentation with AIFS–AUF, Morocco</figcaption></figure>
+      <figure class="g-item"><img src="gallery-11-aaice-2025-sousse.jpg" alt="Launch of the Omuzaire Africa Mentorship Platform — AAICE 2025, University of Sousse" loading="lazy" decoding="async"><figcaption>Launch of the Omuzaire Africa Mentorship Platform — AAICE 2025, University of Sousse</figcaption></figure>
+      <figure class="g-item"><img src="gallery-12-twise-night-2025.jpg" alt="Opening speech, TWISE Night — European Researchers' Night 2025" loading="lazy" decoding="async"><figcaption>Opening speech, TWISE Night — European Researchers' Night 2025</figcaption></figure>
+      <figure class="g-item"><img src="gallery-13-msca-glopol.jpg" alt="MSCA-GLOPOL session — Horizon Europe Tunisia" loading="lazy" decoding="async"><figcaption>MSCA-GLOPOL session — Horizon Europe Tunisia</figcaption></figure>
+    </div>
+  </section>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lb-close" aria-label="Close">×</button>
+    <button class="lb-prev" aria-label="Previous">‹</button>
+    <figure><img alt=""><figcaption></figcaption></figure>
+    <button class="lb-next" aria-label="Next">›</button>
+    <div class="lb-count"></div>
+  </div>
+
   <!-- CONTACT -->
   <section id="contact">
     <div class="kicker">Get in touch</div>
@@ -416,5 +467,26 @@ footer{padding:36px 0 48px;color:var(--muted);font-size:12px;border-top:1px soli
   <div class="wrap">© <span id="yr">2026</span> Ahmed Maalel · ISSAT Sousse · RIADI Lab, ENSI</div>
 </footer>
 <script>document.getElementById('yr').textContent=new Date().getFullYear();</script>
+<script>
+(function(){
+  var items=[].slice.call(document.querySelectorAll('.g-item'));
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.12});
+    items.forEach(function(el,i){el.style.transitionDelay=(i%3)*0.1+'s';io.observe(el);});
+  } else items.forEach(function(el){el.classList.add('in');});
+  var lb=document.getElementById('lightbox'),img=lb.querySelector('img'),cap=lb.querySelector('figcaption'),cnt=lb.querySelector('.lb-count'),cur=0,x0=null;
+  function show(i){cur=(i+items.length)%items.length;var im=items[cur].querySelector('img');img.style.opacity=0;setTimeout(function(){img.src=im.src;img.alt=im.alt;cap.textContent=im.alt;cnt.textContent=(cur+1)+' / '+items.length;img.style.opacity=1;},120);}
+  function open(i){show(i);lb.classList.add('open');lb.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';}
+  function close(){lb.classList.remove('open');lb.setAttribute('aria-hidden','true');document.body.style.overflow='';}
+  items.forEach(function(el,i){el.tabIndex=0;el.addEventListener('click',function(){open(i);});el.addEventListener('keydown',function(e){if(e.key==='Enter')open(i);});});
+  lb.querySelector('.lb-close').onclick=close;
+  lb.querySelector('.lb-prev').onclick=function(e){e.stopPropagation();show(cur-1);};
+  lb.querySelector('.lb-next').onclick=function(e){e.stopPropagation();show(cur+1);};
+  lb.addEventListener('click',function(e){if(e.target===lb)close();});
+  document.addEventListener('keydown',function(e){if(!lb.classList.contains('open'))return;if(e.key==='Escape')close();if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1);});
+  lb.addEventListener('touchstart',function(e){x0=e.touches[0].clientX;},{passive:true});
+  lb.addEventListener('touchend',function(e){if(x0===null)return;var dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>50)show(cur+(dx<0?1:-1));x0=null;});
+})();
+</script>
 </body>
 </html>
